@@ -1,0 +1,21 @@
+Bybit
+
+API Key
+OX9DzrI9u0fYj3yk2N
+API Secret
+Rzbne6uivp17xGkTSSm8pnb1i5yo6JUSVEX9
+
+
+
+Binance
+
+API Key
+k8idClQZm1xFBOp582gP2T5cegPGFCZhSAZmBX9F7YLpVG0LKIPpjtdFpG8JHBH8
+API Secret
+AZcEM4yIxzeTGjp3LRzfS9T90KOxLjGGjP0G8EBJkKGjte8PWzORBQkg9Jsp86Mw
+
+
+# ── API Keys ─────────────────────────────────────────────────
+COINGLASS_API_KEY  = "a018f77485404625b415d3351dccc70e"
+TELEGRAM_TOKEN     = "8702072641:AAHquqm7NZGlOHyOrEdJ4-skLrVykFGESDc"
+TELEGRAM_CHAT_ID   = "-1003831313490"
